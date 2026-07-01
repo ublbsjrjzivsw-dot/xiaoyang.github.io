@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.pnpm-store/
+.vite/
+*.local
+.agents/
+*.log
+vite-*.err.log
+vite-*.log
+.DS_Store
